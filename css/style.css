@@ -1,0 +1,427 @@
+@charset "utf-8";
+body {
+	font-family: Noto Sans Traditional Chinese,Sans-serif ;
+	font-size: 32px;
+	color: #242424;
+}
+.innerWrap {
+	width: 100%; /* 設定寬度 */
+	height: 400px; /* 設定高度，內容超過此高度才會滾動 */
+	overflow-y: auto; /* 當內容超過高度時自動啟用滾動 */
+	/* 隱藏滑桿：Firefox */
+	scrollbar-width: none;
+	/* 隱藏滑桿：IE 與舊版 Edge */
+	-ms-overflow-style: none;
+}
+
+/* 隱藏滑桿：Chrome, Safari, 新版 Edge */
+.innerWrap::-webkit-scrollbar {
+    display: none;
+}
+.footer {
+	background-color: #a9e5ff;
+	display: flex;
+	justify-content: space-around;
+	padding: 10px 0;
+	font-size: 14px;
+}
+
+																			                           
+header .innerWrap img {
+	display: flex;
+	position: relative;
+	left: 350px;
+	top: 90px;
+}
+nav {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	background-color: #a9e5ff;
+}
+ nav ul {
+	display: flex;
+	justify-content: space-around;
+	width: 1240px;
+	margin: 0 auto;
+	padding: 10px 20px;
+	font-size: 20px;
+}
+ nav ul li a:hover {
+	text-decoration: underline;
+}
+header .innerWrap {
+	display: flex;
+}
+header h1 {
+	font-size: 40px;
+	position: relative;
+	left: 350px;
+	top: 225px;
+}
+header h2 {
+	font-size: 35px;
+	position: relative;
+	left: 232px;
+	top: 275px;
+}
+
+
+main nav {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	background-color: #ffffff;
+}
+.container {
+	max-width: 900px;
+	margin: 0 auto; /* 這行最重要：讓整個網頁置中 */
+	padding: 20px;
+}
+.container h2 {
+	text-align:center;
+	padding-top: 40px;
+}
+/* 容器置中 */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* 個人介紹區塊：修正圖片過大與偏移問題 */
+.profile-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+
+.profile-image {
+    width: 350px; /* 限制容器寬度 */
+}
+
+.profile-image img {
+    width: 100%; /* 圖片填滿容器 */
+    height: auto;
+}
+
+.bio-text h3 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.bio-text p {
+    font-size: 22px;
+    line-height: 1.8;
+}
+
+/* 技能區塊：確保在下方 */
+.skills-section {
+    max-width: 600px;
+    margin: 0 auto; /* 讓技能區區塊在中間 */
+}
+
+.skills-section h3 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.skills-grid {
+    display: flex;
+    gap: 200px; /* 兩排技能的距離 */
+	margin-bottom: 100px;
+}
+
+.skills-grid ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills-grid li {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+
+/* 標題樣式 */
+.WorkSec h3 {
+    font-size: 32px;
+    margin-bottom: 30px;
+	padding-top: 70px;
+	text-align: center;
+}
+
+/* 建立 2x2 網格佈局 */
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 250px); /* 兩列，每列 250px */
+    gap: 30px; /* 方塊之間的間距 */
+    justify-content: center; /* 網格置中 */
+    list-style: none;
+    padding: 0;
+}
+
+/* 階段 1：一般狀態 (未被點到) */
+.work-grid li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 180px;
+    background-color: #a9e5ff; /* 藍色背景 */
+    color: #333;
+    text-decoration: none;
+    border-radius: 15px;
+    font-size: 24px;
+    transition: all 0.3s ease; /* 增加平滑過渡效果 */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* 階段 2：滑鼠觸碰到 (Hover) */
+.work-grid li a:hover {
+    background-color: #8ac9e5; /* 深藍色 */
+    transform: translateY(-5px); /* 輕微上浮感 */
+	color: #eee;
+}
+
+/* 階段 3：點下去的那一刻 (Active/Selected) */
+/* 如果要呈現「點選後」的顏色，可以使用 :active */
+.work-grid li a:active {
+    background-color: #7DAFCE; /* 深一點的藍灰色 */
+    color: #FFFFFF;
+}
+
+/* 如果你是要在該頁面時讓該按鈕維持顏色，可以手動在 HTML 加入 .selected 類別 */
+.work-grid li a.selected {
+    background-color: #eee;
+    color: #FFFFFF;
+}
+.WorkSec {
+	padding-bottom: 70px;
+}
+.WorkSec a {
+	background-color: #808080;
+	display: block;
+	text-align: center;
+	padding: 40px 0;
+	border-radius: 10px;
+	font-size: 30px;
+}
+.WorkSec ul{
+	width: 300px;
+	margin: 0 auto;
+}
+.WorkSec li {
+	margin-bottom: 20px;
+}
+
+/* 聯絡表單容器 */
+.formSec {
+	max-width: 600px;
+	margin: 0 auto; /* 整個區塊置中 */
+	text-align: center;
+}
+
+	.formSec h3 {
+		font-size: 60px; /* 根據截圖調整大標題 */
+		margin-bottom: 40px;
+		color: #000;
+	}
+
+	/* 表單內部的排版 */
+	.formSec p {
+		font-size: 24px;
+		margin-bottom: 20px;
+		display: flex;
+		justify-content: center;
+		align-items: flex-start;
+	}
+
+	/* 讓左側文字標籤寬度固定，輸入框才會對齊 */
+	.formSec label {
+		width: 120px;
+		text-align: left;
+	}
+
+	/* 輸入框樣式優化 */
+	.formSec input[type="text"],
+	.formSec input[type="tel"],
+	.formSec input[type="email"],
+	.formSec select,
+	.formSec textarea {
+		width: 300px;
+		padding: 5px;
+		font-size: 18px;
+		border: 1px solid #ccc;
+		border-radius: 4px;
+	}
+
+	.formSec textarea {
+		height: 100px;
+	}
+
+/* 傳送按鈕樣式 */
+.submit-p {
+	justify-content: center !important; /* 強制按鈕置中 */
+	margin-top: 30px;
+}
+
+.submit-btn {
+	background: none;
+	border: none;
+	font-size: 32px;
+	cursor: pointer;
+	font-weight: bold;
+}
+
+	.submit-btn:hover {
+		color: #555;
+		text-decoration: underline;
+	}
+
+.Title {
+	padding-top: 60px;
+	text-align: center;
+}
+/* 企鵝館摺頁容器 */
+.P {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.P p{
+	margin-bottom: 20px;
+}
+
+/* 讓摺頁的兩張圖片橫向並排 */
+.P .img-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* 圖片間距 */
+}
+
+.P img {
+    width: 400px; /* 根據設計稿比例調整寬度 */
+    height: auto;
+}
+.P2 p {
+	font-size: 25px;
+	margin-top: 35px;
+	padding-bottom: 10px;
+	text-align: center;
+}
+.Packaging {
+	text-align: center;
+	margin-bottom: 20px;
+}
+.Packaging li {
+	padding-bottom: 30px;
+}
+p img {
+	text-align: center;
+}
+.magazine {
+	text-align: center;
+	padding-bottom: 50px;
+	margin-top: 30px;
+}
+.magazine li {
+	margin-bottom: 20px;
+	
+}
+.magazine li img {
+	border: solid #e1e1e1;
+}
+p img {
+	text-align: center;
+}
+.magazine1 {
+	display: flex; /* 啟用 Flexbox */
+	justify-content: center; /* 讓內容（圖片）水平置中 */
+	align-items: center; /* 讓內容垂直置中（如果高度不同） */
+	gap: 40px; /* 圖片之間的間距 */
+	padding-bottom: 50px;
+	margin-top: 10px;
+	list-style: none; /* 移除清單的小圓點 */
+	padding-left: 0; /* 移除瀏覽器預設的清單內縮 */
+}
+/* 確保圖片本身不會超出螢幕 */
+.magazine1 li img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+/* 統一處理頁面中的圖片 */
+ .P2 img {
+	display: block;
+	margin: 20px auto; /* 上下留白，左右自動置中 */
+	max-width: 80%; /* 避免圖片過大超出螢幕 */
+	height: auto;
+}
+
+.poster-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    list-style: none;
+    padding: 0;
+}
+
+.poster-list li img {
+    width: 280px; /* 調整海報寬度 */
+    background-color: #fff; /* 海報通常有白色邊框感 */
+    padding: 5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.P2 section{
+	padding-bottom: 30px;
+}
+
+.CIS {
+	text-align: center;
+}
+.CIS img {
+	border: solid 1px #ccc;
+}
+.CIS li {
+	padding-bottom: 30px;
+}
+
+.formSec h3 {
+	font-size: 35px;
+	margin-top: 75px;
+	margin-bottom: 30px;
+}
+.submitP {
+    border: 1px solid #a9e5ff;
+    width: 120px;
+    border-radius: 30px; /* 增加圓角讓它更橢圓，看起來更舒服 */
+    margin: 42px auto 0; /* 增加 margin-top 讓按鈕與上方輸入框也保持距離 */
+    padding: 10px 0;    /* 這裡由 5px 改為 15px，上下留白會變明顯 */
+    display: flex;
+    justify-content: center;
+    background-color: #a9e5ff;
+    transition: background-color 0.3s; /* 加入轉場效果 */
+}
+
+/* 額外建議：加上滑鼠懸停效果，讓按鈕更有互動感 */
+.submitP:hover {
+    background-color: #8ac9e5;
+    cursor: pointer;
+}
+
+.submit-btn {
+	background: none;
+	border: none;
+	font-size: 20px; /* 縮小文字 */
+	cursor: pointer;
+	font-weight: bold;
+}
+.formSec {
+	margin-bottom: 100px;
+}
